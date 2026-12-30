@@ -1,0 +1,52 @@
+project:
+  name: ROLLY
+  version: "0.1.0"
+  engine: Godot
+  engine_version: "4.x"
+  language: GDScript
+  target_platform: Android
+  renderer: mobile
+  status: prototype
+
+main_scene: scenes/Main.tscn
+entry_script: scripts/main.gd
+
+features:
+  implemented:
+    - 3D rolling cheese wheel prototype
+    - White mouse character with red scarf
+    - Floating wooden platforms
+    - Rigidbody-based movement
+    - Jump input
+    - On-screen touch buttons
+    - Third-person follow camera
+    - Score counter
+    - Checkpoint and respawn
+  planned:
+    - Refined wheel balancing physics
+    - Animated mouse model
+    - Improved virtual joystick
+    - Easy, Moderate, and Impossible difficulty modes
+    - Moving platforms and hazards
+    - Multiplayer 1v1 and 1v3
+    - Teammate rescue and trivia system
+    - Voice and text chat
+    - Android release build
+
+controls:
+  forward: "Up arrow button"
+  backward: "Down arrow button"
+  steer_left: "Left arrow button"
+  steer_right: "Right arrow button"
+  jump: "JUMP button"
+
+project_files:
+  - project.godot
+  - scenes/Main.tscn
+  - scripts/main.gd
+  - README.md
+
+notes:
+  - "This YAML file documents the project; Godot does not import it as a project."
+  - "Open project.godot in Godot Android Editor to run the prototype."
+  - "The prototype has not yet been verified on the user's Android device."
